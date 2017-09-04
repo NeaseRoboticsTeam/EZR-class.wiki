@@ -1,1 +1,2 @@
 Welcome to the Willpower-class wiki!
+Hello Everyone! Whether you are from the ends of the Earth or just another Positronic Panther ready to get started with Nease Robotic's c++ FRC Custom Class. This class is loaded with functions that will make your day easier and hey if you are looking to see a real world example of how FIRST's WPILib functions work you have come to the right place. Go to the wiki page to find an explanation of each function!
